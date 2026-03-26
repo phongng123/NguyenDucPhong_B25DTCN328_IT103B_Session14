@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.login-box {
+    width: 300px;
+    border: 1px solid black;
+    padding: 15px;
+    margin: 50px auto;
+}
+
+.login-box h2 {
+    margin-top: 0;
+}
+
+.login-box input {
+    width: 100%;
+    margin: 8px 0;
+    padding: 5px;
+}
+
+.login-box button {
+    margin-top: 8px;
+    padding: 5px 10px;
+}
